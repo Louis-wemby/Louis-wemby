@@ -12,7 +12,7 @@
 
 ### 🧬 About Me
 
-👋🏻Hi there! This is **Louis**. I'm a college student at HUST, passionate about the intersection of **Biology** and **Artificial Intelligence**.
+👋🏻Hi there! This is **Louis**. I'm an MPhil student at LKS Faculty of Medicine, The University of Hong Kong (HKUMed), passionate about the intersection of **Biology** and **Artificial Intelligence**.
 
 - 🔭 **I’m currently working on:** Deciphering heterogeneity in tissues using **Single-cell RNA-seq** & **Spatial Transcriptomics**.
 - 🌱 **I’m currently learning:** **Mathematical Modeling** to simulate biological dynamics and **Deep Learning** architectures for biological problems.
