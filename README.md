@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=9932CC&center=true&vCenter=true&width=800&lines=Hi,+I'm+a+college+senior+🧑🏻‍🎓;Explaining+Life+with+Data+📊;Focusing+on+Single-Cell+%26+Spatial+Omics+🌌;Exploring+AI+%2B+Biology+🤖" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=9932CC&center=true&vCenter=true&width=800&lines=Hi,+I'm+a+research+postgraduate+🧑🏻‍🎓;Explaining+Life+with+Data+📊;Focusing+on+Cancer+Evolution+%26+Multi-Omics+🌌;Exploring+AI+%2B+Biology+🤖" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -14,10 +14,10 @@
 
 👋🏻Hi there! This is **Louis**. I'm an MPhil student at LKS Faculty of Medicine, The University of Hong Kong (HKUMed), passionate about the intersection of **Biology** and **Artificial Intelligence**.
 
-- 🔭 **I’m currently working on:** Deciphering heterogeneity in tissues using **Single-cell RNA-seq** & **Spatial Transcriptomics**.
+- 🔭 **I’m currently working on:** Deciphering tumor evolution with computational methods.
 - 🌱 **I’m currently learning:** **Mathematical Modeling** to simulate biological dynamics and **Deep Learning** architectures for biological problems.
 - 💡 **I’m interested in:** AI for Biology (AI4Biology) and Systems Biology.
-- 🧩 **Fun Fact:** I enjoy playing and watching basketball games & playing video games on Nintendo Switch!
+- 🧩 **Fun Fact:** I enjoy playing basketball & playing video games on Nintendo Switch!
 
 ---
 
